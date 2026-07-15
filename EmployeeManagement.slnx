@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeManagement/EmployeeManagement.csproj" />
+  <Project Path="EmployeeManagementClassLibrary/EmployeeManagementClassLibrary.csproj" Id="66efd167-2b04-4829-ba8e-55e549d5d2a8" />
+</Solution>
